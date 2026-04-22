@@ -1,0 +1,98 @@
+/* ============================================================
+   ESTILO.CSS — Ponto de entrada principal do CSS
+   Plataforma de Gestão de Estágios FCT
+
+   Este ficheiro NÃO tem estilos directos.
+   Importa todos os outros ficheiros CSS por ordem.
+   Se precisares de mexer em algo, vai ao ficheiro certo:
+
+     base.css         → variáveis CSS, reset, tipografia
+     layout.css       → sidebar, conteúdo principal, cabeçalho de página
+     cards.css        → cartões de estatística, secções de conteúdo
+     botoes.css       → botões (.btn e variantes)
+     badges.css       → etiquetas de estado (.badge e variantes)
+     alertas.css      → mensagens de feedback (.alert)
+     tabelas.css      → tabelas de dados
+     formularios.css  → campos, labels, inputs, textareas
+     modais.css       → janelas de diálogo (popups)
+     icones.css       → ícones SVG inline
+   ============================================================ */
+
+@import url('base.css');
+@import url('layout.css');
+@import url('cards.css');
+@import url('botoes.css');
+@import url('badges.css');
+@import url('alertas.css');
+@import url('tabelas.css');
+@import url('formularios.css');
+@import url('modais.css');
+@import url('icones.css');
+
+/* ── Estilos globais residuais ────────────────────────────────
+   Qualquer coisa que não encaixe nos ficheiros acima fica aqui.
+   Se crescer muito, cria um ficheiro novo e importa-o acima.
+   ─────────────────────────────────────────────────────────── */
+
+/* Tabs (separadores de conteúdo dentro de uma página) */
+.tabs {
+    display: flex;
+    gap: 4px;
+    border-bottom: 2px solid #ecf0f1;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.tab-btn {
+    padding: 10px 18px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-size: 14px;
+    font-weight: 600;
+    color: #7f8c8d;
+    cursor: pointer;
+    font-family: inherit;
+    margin-bottom: -2px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.tab-btn:hover { color: #2c3e50; }
+
+.tab-btn.active {
+    color: #2c3e50;
+    border-bottom-color: #3498db;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Barra de pesquisa reutilizável */
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 2px solid #ecf0f1;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    transition: border-color 0.2s;
+}
+
+.barra-pesquisa:focus-within { border-color: #3498db; }
+
+.barra-pesquisa input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    background: transparent;
+    color: #2c3e50;
+    padding: 0;
+    width: auto;
+    box-shadow: none;
+}
+
+.barra-pesquisa input::placeholder { color: #b2bec3; }

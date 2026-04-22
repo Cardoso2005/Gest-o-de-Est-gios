@@ -1,0 +1,128 @@
+/* ============================================================
+   FORMULARIOS.CSS — Campos, labels e formulários
+
+   Este ficheiro trata todos os inputs, textareas, selects,
+   labels, grupos de campos e acções de formulário.
+   ============================================================ */
+
+
+/* ── Grupo de campo (label + input) ──────────────────────────── */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* Label do campo */
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 7px;
+}
+
+/* Asterisco dos campos obrigatórios */
+.form-group label .required,
+.required {
+    color: #e74c3c;
+    margin-left: 2px;
+}
+
+/* Texto de ajuda abaixo do input */
+.form-group .help-text,
+.form-group small {
+    display: block;
+    font-size: 12px;
+    color: #7f8c8d;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+
+/* ── Inputs, textareas e selects ─────────────────────────────── */
+
+.form-group input,
+.form-group textarea,
+.form-group select,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+textarea,
+select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #2c3e50;
+    background-color: #f9fafb;
+    transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+/* Estado de foco */
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #3498db;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+/* Textarea com resize vertical */
+.form-group textarea,
+textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+/* Select — remover aparência padrão do browser */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236c757d' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 35px;
+}
+
+
+/* ── Layout em grelha (dois campos lado a lado) ──────────────── */
+
+/* Dois campos iguais lado a lado */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Três campos lado a lado */
+.form-row-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+}
+
+@media (max-width: 600px) {
+    .form-row, .form-row-3 { grid-template-columns: 1fr; }
+}
+
+
+/* ── Barra de acções do formulário ───────────────────────────── */
+
+/* Linha com os botões no fim do formulário */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 2px solid #ecf0f1;
+    flex-wrap: wrap;
+}

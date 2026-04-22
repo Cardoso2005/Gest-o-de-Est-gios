@@ -1,0 +1,106 @@
+/* ============================================================
+   BOTOES.CSS — Botões da plataforma
+
+   Classe base: .btn
+   Variantes de cor: .btn-primary, .btn-success, .btn-danger, .btn-secondary
+   Tamanhos: .btn-sm (pequeno), normal, .btn-lg (grande)
+   ============================================================ */
+
+
+/* ── Botão base ──────────────────────────────────────────────── */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ── Tamanhos ────────────────────────────────────────────────── */
+
+/* Pequeno — para tabelas e listas */
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 6px;
+    gap: 5px;
+}
+
+/* Grande — para acções de destaque */
+.btn-lg {
+    padding: 13px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+
+/* ── Variantes de cor ────────────────────────────────────────── */
+
+/* Primário (azul) — acção principal da página */
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+.btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.35);
+}
+
+/* Sucesso (verde) — confirmar, aprovar, validar */
+.btn-success {
+    background-color: #27ae60;
+    color: white;
+}
+.btn-success:hover {
+    background-color: #1e8449;
+    transform: translateY(-1px);
+}
+
+/* Perigo (vermelho) — apagar, rejeitar */
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+.btn-danger:hover {
+    background-color: #c0392b;
+    transform: translateY(-1px);
+}
+
+/* Secundário (cinzento) — acção secundária, cancelar */
+.btn-secondary {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border: 1px solid #d5dbdb;
+}
+.btn-secondary:hover {
+    background-color: #d5dbdb;
+}
+
+/* Aviso (amarelo) — acção que precisa de atenção */
+.btn-warning {
+    background-color: #f39c12;
+    color: white;
+}
+.btn-warning:hover {
+    background-color: #d68910;
+}

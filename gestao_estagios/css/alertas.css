@@ -1,0 +1,61 @@
+/* ============================================================
+   ALERTAS.CSS — Mensagens de feedback ao utilizador
+
+   Aparecem no topo de uma página após uma acção
+   (guardar, erro, aviso…).
+
+   Classe base: .alert
+   Variantes:   .alert-success, .alert-error, .alert-warning, .alert-info
+   ============================================================ */
+
+
+/* ── Alerta base ─────────────────────────────────────────────── */
+
+.alert {
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    animation: alerta-entrar 0.25s ease;
+}
+
+@keyframes alerta-entrar {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ── Variantes ───────────────────────────────────────────────── */
+
+/* Sucesso — acção realizada com êxito */
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border-left: 4px solid #27ae60;
+}
+
+/* Erro — algo correu mal */
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #e74c3c;
+}
+
+/* Aviso — atenção necessária mas não é erro */
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border-left: 4px solid #f39c12;
+}
+
+/* Informação — mensagem neutra */
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border-left: 4px solid #17a2b8;
+}

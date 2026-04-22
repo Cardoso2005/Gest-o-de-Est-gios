@@ -1,0 +1,44 @@
+/* ============================================================
+   BADGES.CSS — Etiquetas de estado e tipo
+
+   Usadas para mostrar estados (Activo, Pendente, Validado…)
+   e tipos (Aluno, Professor, Empresa…).
+
+   Classe base: .badge
+   Variantes:   .badge-success, .badge-warning, .badge-danger,
+                .badge-info, .badge-primary, .badge-secondary
+   ============================================================ */
+
+
+/* ── Badge base ──────────────────────────────────────────────── */
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+}
+
+
+/* ── Variantes de estado ─────────────────────────────────────── */
+
+/* Verde — activo, aprovado, validado, concluído */
+.badge-success  { background-color: #d4edda; color: #155724; }
+
+/* Amarelo — pendente, atenção, em espera */
+.badge-warning  { background-color: #fff3cd; color: #856404; }
+
+/* Vermelho — erro, rejeitado, cancelado, inactivo */
+.badge-danger   { background-color: #f8d7da; color: #721c24; }
+
+/* Azul-claro — informação, em curso */
+.badge-info     { background-color: #d1ecf1; color: #0c5460; }
+
+/* Azul — tipo primário (ex: tipo de utilizador "Aluno") */
+.badge-primary  { background-color: #cce5ff; color: #004085; }
+
+/* Cinzento — neutro, desactivado, rascunho */
+.badge-secondary { background-color: #e2e3e5; color: #383d41; }

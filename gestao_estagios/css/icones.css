@@ -1,0 +1,54 @@
+/* ============================================================
+   ICONES.CSS — Ícones SVG inline (gerados por icones.php)
+
+   Os SVGs são gerados pela função icone() em icones.php.
+   Herdam a cor do elemento pai via "currentColor",
+   por isso só precisas de alterar a cor do elemento pai no CSS.
+
+   Exemplo:
+     .meu-elemento { color: #e74c3c; }
+     .meu-elemento svg { /* herda automaticamente */ }
+   ============================================================ */
+
+
+/* ── Classe base aplicada a todos os SVGs ────────────────────── */
+
+.icone {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+
+/* ── Contextos específicos ───────────────────────────────────── */
+
+/* Ícone no stat-card */
+.stat-icon svg {
+    color: #7f8c8d;
+}
+
+/* Ícone no estado vazio */
+.empty-state svg {
+    color: #bdc3c7;
+    margin-bottom: 15px;
+}
+
+/* Ícone no logout */
+.btn-logout svg     { color: #e74c3c; }
+.btn-logout:hover svg { color: white; }
+
+/* Ícone no menu lateral */
+.menu-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+/* Ícone no logótipo da sidebar */
+.logo-icon svg {
+    color: rgba(255, 255, 255, 0.85);
+}
